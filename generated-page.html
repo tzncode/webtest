@@ -1,0 +1,364 @@
+<html lang="en" class="scroll-smooth"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IntegratedBio - Cellular Longevity</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body { font-family: 'Inter', sans-serif; }
+.reveal { opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal.active { opacity: 1; transform: translateY(0); }
+</style><link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist">.font-geist { font-family: 'Geist', sans-serif !important; }</style><link id="all-fonts-link-font-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-roboto">.font-roboto { font-family: 'Roboto', sans-serif !important; }</style><link id="all-fonts-link-font-montserrat" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-montserrat">.font-montserrat { font-family: 'Montserrat', sans-serif !important; }</style><link id="all-fonts-link-font-poppins" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-poppins">.font-poppins { font-family: 'Poppins', sans-serif !important; }</style><link id="all-fonts-link-font-playfair" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"><style id="all-fonts-style-font-playfair">.font-playfair { font-family: 'Playfair Display', serif !important; }</style><link id="all-fonts-link-font-instrument-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-instrument-serif">.font-instrument-serif { font-family: 'Instrument Serif', serif !important; }</style><link id="all-fonts-link-font-merriweather" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"><style id="all-fonts-style-font-merriweather">.font-merriweather { font-family: 'Merriweather', serif !important; }</style><link id="all-fonts-link-font-bricolage" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-bricolage">.font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }</style><link id="all-fonts-link-font-jakarta" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-jakarta">.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }</style><link id="all-fonts-link-font-manrope" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-manrope">.font-manrope { font-family: 'Manrope', sans-serif !important; }</style><link id="all-fonts-link-font-space-grotesk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-space-grotesk">.font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }</style><link id="all-fonts-link-font-work-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-work-sans">.font-work-sans { font-family: 'Work Sans', sans-serif !important; }</style><link id="all-fonts-link-font-pt-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-pt-serif">.font-pt-serif { font-family: 'PT Serif', serif !important; }</style><link id="all-fonts-link-font-geist-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist-mono">.font-geist-mono { font-family: 'Geist Mono', monospace !important; }</style><link id="all-fonts-link-font-space-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-space-mono">.font-space-mono { font-family: 'Space Mono', monospace !important; }</style><link id="all-fonts-link-font-quicksand" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-quicksand">.font-quicksand { font-family: 'Quicksand', sans-serif !important; }</style><link id="all-fonts-link-font-nunito" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-nunito">.font-nunito { font-family: 'Nunito', sans-serif !important; }</style></head>
+<body class="bg-[#f2f0ed] text-slate-800 antialiased selection:bg-emerald-200 selection:text-emerald-900">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative h-screen w-full overflow-hidden bg-slate-900 text-white flex flex-col justify-between" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:378,&quot;h&quot;:852,&quot;abs_x&quot;:763,&quot;abs_y&quot;:41}">
+        
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:378,&quot;h&quot;:852,&quot;abs_x&quot;:763,&quot;abs_y&quot;:41}">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&amp;w=2564&amp;auto=format&amp;fit=crop" alt="Abstract Fluid Background" class="h-full w-full object-cover opacity-80 mix-blend-overlay filter contrast-125 brightness-75 scale-105" bis_size="{&quot;x&quot;:-9,&quot;y&quot;:-21,&quot;w&quot;:396,&quot;h&quot;:894,&quot;abs_x&quot;:754,&quot;abs_y&quot;:20}">
+            <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/60 to-transparent mix-blend-multiply" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:378,&quot;h&quot;:852,&quot;abs_x&quot;:763,&quot;abs_y&quot;:41}"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:378,&quot;h&quot;:852,&quot;abs_x&quot;:763,&quot;abs_y&quot;:41}"></div>
+        </div>
+
+        <!-- Header / Nav -->
+        <header class="relative z-10 w-full px-6 py-6 flex justify-between items-start reveal active" bis_size="{&quot;x&quot;:0,&quot;y&quot;:0,&quot;w&quot;:378,&quot;h&quot;:80,&quot;abs_x&quot;:763,&quot;abs_y&quot;:41}">
+            <!-- Logo -->
+            <div class="flex items-center gap-3" bis_size="{&quot;x&quot;:24,&quot;y&quot;:24,&quot;w&quot;:165,&quot;h&quot;:32,&quot;abs_x&quot;:787,&quot;abs_y&quot;:65}">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="orbit" class="lucide lucide-orbit w-8 h-8 text-white/90" bis_size="{&quot;x&quot;:24,&quot;y&quot;:24,&quot;w&quot;:32,&quot;h&quot;:32,&quot;abs_x&quot;:787,&quot;abs_y&quot;:65}"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"></path><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"></path><circle cx="12" cy="12" r="3"></circle><circle cx="19" cy="5" r="2"></circle><circle cx="5" cy="19" r="2"></circle></svg>
+                <span class="text-xl font-medium tracking-tight text-white/90" bis_size="{&quot;x&quot;:68,&quot;y&quot;:26,&quot;w&quot;:121,&quot;h&quot;:28,&quot;abs_x&quot;:831,&quot;abs_y&quot;:67}">IntegratedBio</span>
+            </div>
+
+            <!-- Floating Nav Pill -->
+            <nav class="hidden md:flex items-center bg-[#e4e4e0]/90 backdrop-blur-md rounded-full pl-6 pr-1 py-1 shadow-lg shadow-black/5" bis_size="{&quot;x&quot;:0,&quot;y&quot;:342,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:763,&quot;abs_y&quot;:383}">
+                <div class="flex gap-8 text-xs font-medium tracking-wide text-slate-600 mr-6" bis_size="{&quot;x&quot;:0,&quot;y&quot;:342,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:763,&quot;abs_y&quot;:383}">
+                    <a href="#features" class="hover:text-black transition-colors uppercase" bis_size="{&quot;x&quot;:0,&quot;y&quot;:342,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:763,&quot;abs_y&quot;:383}">Platform</a>
+                    <a href="#testimonials" class="hover:text-black transition-colors uppercase" bis_size="{&quot;x&quot;:0,&quot;y&quot;:342,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:763,&quot;abs_y&quot;:383}">Company</a>
+                    <a href="#pricing" class="hover:text-black transition-colors uppercase" bis_size="{&quot;x&quot;:0,&quot;y&quot;:342,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:763,&quot;abs_y&quot;:383}">Newsroom</a>
+                </div>
+                <a href="#contact" class="bg-[#1a2e26] text-[#e4e4e0] text-xs font-medium tracking-wide uppercase px-5 py-3 rounded-full hover:bg-black transition-transform hover:scale-105" bis_size="{&quot;x&quot;:0,&quot;y&quot;:342,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:763,&quot;abs_y&quot;:383}">
+                    Work with us
+                </a>
+            </nav>
+            
+            <!-- Mobile Menu Icon -->
+            <button class="md:hidden text-white" bis_size="{&quot;x&quot;:322,&quot;y&quot;:24,&quot;w&quot;:32,&quot;h&quot;:32,&quot;abs_x&quot;:1085,&quot;abs_y&quot;:65}">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-8 h-8" bis_size="{&quot;x&quot;:322,&quot;y&quot;:24,&quot;w&quot;:32,&quot;h&quot;:32,&quot;abs_x&quot;:1085,&quot;abs_y&quot;:65}"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+            </button>
+        </header>
+
+        <!-- Hero Main Content -->
+        <div class="relative z-10 px-6 md:px-12 w-full max-w-[90rem] mx-auto flex-1 flex flex-col justify-center" bis_size="{&quot;x&quot;:0,&quot;y&quot;:80,&quot;w&quot;:378,&quot;h&quot;:522,&quot;abs_x&quot;:763,&quot;abs_y&quot;:121}">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-medium tracking-tight leading-[1.05] max-w-5xl text-[#e8ebe4] reveal delay-100 active" bis_size="{&quot;x&quot;:24,&quot;y&quot;:215,&quot;w&quot;:330,&quot;h&quot;:251,&quot;abs_x&quot;:787,&quot;abs_y&quot;:256}">
+                Synthesizing the  dawn of cellular  longevity.
+            </h1>
+        </div>
+
+        <!-- Hero Footer Info -->
+        <div class="relative z-10 px-6 md:px-12 py-10 w-full max-w-[90rem] mx-auto flex flex-col md:flex-row items-end justify-between gap-8" bis_size="{&quot;x&quot;:0,&quot;y&quot;:602,&quot;w&quot;:378,&quot;h&quot;:249,&quot;abs_x&quot;:763,&quot;abs_y&quot;:643}">
+            <p class="text-lg md:text-xl text-white/80 max-w-md font-light leading-relaxed reveal delay-200 active" bis_size="{&quot;x&quot;:24,&quot;y&quot;:642,&quot;w&quot;:330,&quot;h&quot;:87,&quot;abs_x&quot;:787,&quot;abs_y&quot;:683}">
+                We unravel complex biology with optogenetics, chemistry, and AI for small molecule therapeutic discovery.
+            </p>
+
+            <div class="flex items-center gap-4 reveal delay-300 active" bis_size="{&quot;x&quot;:59,&quot;y&quot;:762,&quot;w&quot;:294,&quot;h&quot;:50,&quot;abs_x&quot;:822,&quot;abs_y&quot;:803}">
+                <button class="bg-[#1a2e26] text-[#e4e4e0] text-xs font-medium tracking-wide uppercase px-8 py-4 rounded-full border border-white/10 hover:bg-black transition-all" bis_size="{&quot;x&quot;:59,&quot;y&quot;:762,&quot;w&quot;:230,&quot;h&quot;:50,&quot;abs_x&quot;:822,&quot;abs_y&quot;:803}">
+                    Discover our Platform
+                </button>
+                <button class="bg-[#d4eeb2] text-[#1a2e26] w-12 h-12 rounded-full flex items-center justify-center hover:scale-110 transition-transform" bis_size="{&quot;x&quot;:306,&quot;y&quot;:763,&quot;w&quot;:48,&quot;h&quot;:48,&quot;abs_x&quot;:1069,&quot;abs_y&quot;:804}">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-5 h-5" bis_size="{&quot;x&quot;:320,&quot;y&quot;:777,&quot;w&quot;:20,&quot;h&quot;:20,&quot;abs_x&quot;:1083,&quot;abs_y&quot;:818}"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUSTED BY -->
+    <section class="py-12 bg-[#f2f0ed] border-b border-stone-200" bis_size="{&quot;x&quot;:0,&quot;y&quot;:852,&quot;w&quot;:378,&quot;h&quot;:245,&quot;abs_x&quot;:763,&quot;abs_y&quot;:893}">
+        <div class="container mx-auto px-6" bis_size="{&quot;x&quot;:0,&quot;y&quot;:900,&quot;w&quot;:378,&quot;h&quot;:148,&quot;abs_x&quot;:763,&quot;abs_y&quot;:941}">
+            <p class="text-center text-stone-500 text-sm font-medium mb-8 reveal" bis_size="{&quot;x&quot;:24,&quot;y&quot;:930,&quot;w&quot;:330,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:971}">Pioneering research supported by</p>
+            <div class="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)] opacity-60 grayscale mix-blend-multiply reveal group">
+    <style>
+        @keyframes slide-left {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+        .animate-slide-left {
+            animation: slide-left 40s linear infinite;
+        }
+        .group:hover .animate-slide-left {
+            animation-play-state: paused;
+        }
+    </style>
+    
+    <div class="flex items-center justify-center md:justify-start [&amp;_iconify-icon]:mx-12 md:[&amp;_iconify-icon]:mx-16 animate-slide-left shrink-0">
+        <iconify-icon icon="simple-icons:pfizer" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:bayer" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:novartis" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:gsk" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:roche" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:merck" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:sanofi" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:astrazeneca" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:moderna" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:johnsonandjohnson" width="96" class="text-stone-800"></iconify-icon>
+    </div>
+
+    <div class="flex items-center justify-center md:justify-start [&amp;_iconify-icon]:mx-12 md:[&amp;_iconify-icon]:mx-16 animate-slide-left shrink-0" aria-hidden="true">
+        <iconify-icon icon="simple-icons:pfizer" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:bayer" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:novartis" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:gsk" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:roche" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:merck" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:sanofi" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:astrazeneca" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:moderna" width="96" class="text-stone-800"></iconify-icon>
+        <iconify-icon icon="simple-icons:johnsonandjohnson" width="96" class="text-stone-800"></iconify-icon>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="py-24 md:py-32 bg-[#f2f0ed]" bis_size="{&quot;x&quot;:0,&quot;y&quot;:1097,&quot;w&quot;:378,&quot;h&quot;:1370,&quot;abs_x&quot;:763,&quot;abs_y&quot;:1138}">
+        <div class="container mx-auto px-6" bis_size="{&quot;x&quot;:0,&quot;y&quot;:1193,&quot;w&quot;:378,&quot;h&quot;:1178,&quot;abs_x&quot;:763,&quot;abs_y&quot;:1234}">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 reveal" bis_size="{&quot;x&quot;:24,&quot;y&quot;:1223,&quot;w&quot;:330,&quot;h&quot;:213,&quot;abs_x&quot;:787,&quot;abs_y&quot;:1264}">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight text-[#1a2e26] max-w-2xl" bis_size="{&quot;x&quot;:24,&quot;y&quot;:1223,&quot;w&quot;:330,&quot;h&quot;:160,&quot;abs_x&quot;:787,&quot;abs_y&quot;:1264}">
+                    Redefining the biological<br bis_size="{&quot;x&quot;:180,&quot;y&quot;:1261,&quot;w&quot;:0,&quot;h&quot;:43,&quot;abs_x&quot;:943,&quot;abs_y&quot;:1302}">clock via computation.
+                </h2>
+                <a href="#" class="group flex items-center gap-2 text-[#1a2e26] mt-6 md:mt-0 border-b border-[#1a2e26] pb-1 hover:opacity-70 transition-opacity" bis_size="{&quot;x&quot;:198,&quot;y&quot;:1407,&quot;w&quot;:155,&quot;h&quot;:29,&quot;abs_x&quot;:961,&quot;abs_y&quot;:1448}">
+                    <span class="text-base font-medium" bis_size="{&quot;x&quot;:198,&quot;y&quot;:1407,&quot;w&quot;:131,&quot;h&quot;:24,&quot;abs_x&quot;:961,&quot;abs_y&quot;:1448}">View Technology</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right w-4 h-4 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" bis_size="{&quot;x&quot;:338,&quot;y&quot;:1411,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:1101,&quot;abs_y&quot;:1452}"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" bis_size="{&quot;x&quot;:24,&quot;y&quot;:1486,&quot;w&quot;:330,&quot;h&quot;:885,&quot;abs_x&quot;:787,&quot;abs_y&quot;:1527}">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-stone-100 reveal delay-100 hover:shadow-md transition-shadow" bis_size="{&quot;x&quot;:24,&quot;y&quot;:1516,&quot;w&quot;:330,&quot;h&quot;:273,&quot;abs_x&quot;:787,&quot;abs_y&quot;:1557}">
+                    <div class="w-12 h-12 bg-emerald-100/50 rounded-full flex items-center justify-center mb-8 text-emerald-800" bis_size="{&quot;x&quot;:57,&quot;y&quot;:1549,&quot;w&quot;:48,&quot;h&quot;:48,&quot;abs_x&quot;:820,&quot;abs_y&quot;:1590}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="dna" class="lucide lucide-dna w-6 h-6" bis_size="{&quot;x&quot;:69,&quot;y&quot;:1561,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:832,&quot;abs_y&quot;:1602}"><path d="m10 16 1.5 1.5"></path><path d="m14 8-1.5-1.5"></path><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"></path><path d="m16.5 10.5 1 1"></path><path d="m17 6-2.891-2.891"></path><path d="M2 15c6.667-6 13.333 0 20-6"></path><path d="m20 9 .891.891"></path><path d="M3.109 14.109 4 15"></path><path d="m6.5 12.5 1 1"></path><path d="m7 18 2.891 2.891"></path><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-medium text-stone-900 mb-3 tracking-tight" bis_size="{&quot;x&quot;:57,&quot;y&quot;:1629,&quot;w&quot;:264,&quot;h&quot;:28,&quot;abs_x&quot;:820,&quot;abs_y&quot;:1670}">Genomic Sequencing</h3>
+                    <p class="text-lg text-stone-500 font-light leading-relaxed" bis_size="{&quot;x&quot;:57,&quot;y&quot;:1669,&quot;w&quot;:264,&quot;h&quot;:87,&quot;abs_x&quot;:820,&quot;abs_y&quot;:1710}">
+                        High-throughput analysis of epigenetic markers to identify key aging drivers in real-time.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-stone-100 reveal delay-200 hover:shadow-md transition-shadow" bis_size="{&quot;x&quot;:24,&quot;y&quot;:1821,&quot;w&quot;:330,&quot;h&quot;:273,&quot;abs_x&quot;:787,&quot;abs_y&quot;:1862}">
+                    <div class="w-12 h-12 bg-blue-100/50 rounded-full flex items-center justify-center mb-8 text-blue-800" bis_size="{&quot;x&quot;:57,&quot;y&quot;:1854,&quot;w&quot;:48,&quot;h&quot;:48,&quot;abs_x&quot;:820,&quot;abs_y&quot;:1895}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="network" class="lucide lucide-network w-6 h-6" bis_size="{&quot;x&quot;:69,&quot;y&quot;:1866,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:832,&quot;abs_y&quot;:1907}"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-medium text-stone-900 mb-3 tracking-tight" bis_size="{&quot;x&quot;:57,&quot;y&quot;:1934,&quot;w&quot;:264,&quot;h&quot;:28,&quot;abs_x&quot;:820,&quot;abs_y&quot;:1975}">Neural Simulation</h3>
+                    <p class="text-lg text-stone-500 font-light leading-relaxed" bis_size="{&quot;x&quot;:57,&quot;y&quot;:1974,&quot;w&quot;:264,&quot;h&quot;:87,&quot;abs_x&quot;:820,&quot;abs_y&quot;:2015}">
+                        Proprietary AI models that simulate cellular interaction pathways at the atomic level.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-stone-100 reveal delay-300 hover:shadow-md transition-shadow" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2127,&quot;w&quot;:330,&quot;h&quot;:273,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2168}">
+                    <div class="w-12 h-12 bg-orange-100/50 rounded-full flex items-center justify-center mb-8 text-orange-800" bis_size="{&quot;x&quot;:57,&quot;y&quot;:2160,&quot;w&quot;:48,&quot;h&quot;:48,&quot;abs_x&quot;:820,&quot;abs_y&quot;:2201}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="flask-conical" class="lucide lucide-flask-conical w-6 h-6" bis_size="{&quot;x&quot;:69,&quot;y&quot;:2172,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:832,&quot;abs_y&quot;:2213}"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"></path><path d="M6.453 15h11.094"></path><path d="M8.5 2h7"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-medium text-stone-900 mb-3 tracking-tight" bis_size="{&quot;x&quot;:57,&quot;y&quot;:2240,&quot;w&quot;:264,&quot;h&quot;:28,&quot;abs_x&quot;:820,&quot;abs_y&quot;:2281}">Molecular Synthesis</h3>
+                    <p class="text-lg text-stone-500 font-light leading-relaxed" bis_size="{&quot;x&quot;:57,&quot;y&quot;:2280,&quot;w&quot;:264,&quot;h&quot;:87,&quot;abs_x&quot;:820,&quot;abs_y&quot;:2321}">
+                        Automated labs synthesizing novel peptides aimed at reversing mitochondrial decay.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section id="testimonials" class="py-24 bg-[#1a2e26] text-[#e4e4e0] overflow-hidden" bis_size="{&quot;x&quot;:0,&quot;y&quot;:2467,&quot;w&quot;:378,&quot;h&quot;:934,&quot;abs_x&quot;:763,&quot;abs_y&quot;:2508}">
+        <div class="container mx-auto px-6 relative" bis_size="{&quot;x&quot;:0,&quot;y&quot;:2563,&quot;w&quot;:378,&quot;h&quot;:742,&quot;abs_x&quot;:763,&quot;abs_y&quot;:2604}">
+            <!-- Decorative circle -->
+            <div class="absolute top-0 right-0 w-96 h-96 bg-emerald-500/20 blur-[120px] rounded-full pointer-events-none" bis_size="{&quot;x&quot;:-6,&quot;y&quot;:2563,&quot;w&quot;:384,&quot;h&quot;:384,&quot;abs_x&quot;:757,&quot;abs_y&quot;:2604}"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2563,&quot;w&quot;:330,&quot;h&quot;:742,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2604}">
+                <div class="reveal" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2593,&quot;w&quot;:330,&quot;h&quot;:414,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2634}">
+                    <div class="flex items-center gap-2 mb-8 text-emerald-300" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2593,&quot;w&quot;:330,&quot;h&quot;:32,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2634}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" class="lucide lucide-quote w-8 h-8 fill-current" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2593,&quot;w&quot;:32,&quot;h&quot;:32,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2634}"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-medium tracking-tight leading-tight mb-8" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2657,&quot;w&quot;:330,&quot;h&quot;:262,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2698}">
+                        "IntegratedBio has fundamentally shifted how we approach longevity. Their platform isn't just theory; it's actionable molecular engineering."
+                    </h2>
+                    <div class="flex items-center gap-4" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2951,&quot;w&quot;:330,&quot;h&quot;:56,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2992}">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&amp;w=100&amp;h=100" class="w-14 h-14 rounded-full border-2 border-emerald-900" alt="Dr. Alistair Vance" bis_size="{&quot;x&quot;:24,&quot;y&quot;:2951,&quot;w&quot;:56,&quot;h&quot;:56,&quot;abs_x&quot;:787,&quot;abs_y&quot;:2992}">
+                        <div bis_size="{&quot;x&quot;:96,&quot;y&quot;:2955,&quot;w&quot;:212,&quot;h&quot;:48,&quot;abs_x&quot;:859,&quot;abs_y&quot;:2996}" class="">
+                            <p class="text-lg font-medium text-white" bis_size="{&quot;x&quot;:96,&quot;y&quot;:2955,&quot;w&quot;:212,&quot;h&quot;:28,&quot;abs_x&quot;:859,&quot;abs_y&quot;:2996}">Dr. Alistair Vance</p>
+                            <p class="text-emerald-400 text-sm" bis_size="{&quot;x&quot;:96,&quot;y&quot;:2983,&quot;w&quot;:212,&quot;h&quot;:20,&quot;abs_x&quot;:859,&quot;abs_y&quot;:3024}">Director of Research, Helix Labs</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-4 reveal delay-200" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3071,&quot;w&quot;:330,&quot;h&quot;:264,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3112}">
+                   <div class="bg-white/5 p-6 rounded-2xl backdrop-blur-sm border border-white/10" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3071,&quot;w&quot;:157,&quot;h&quot;:134,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3112}">
+                       <p class="text-4xl font-medium text-white mb-1" bis_size="{&quot;x&quot;:49,&quot;y&quot;:3096,&quot;w&quot;:107,&quot;h&quot;:40,&quot;abs_x&quot;:812,&quot;abs_y&quot;:3137}">12+</p>
+                       <p class="text-emerald-200/80 text-sm" bis_size="{&quot;x&quot;:49,&quot;y&quot;:3140,&quot;w&quot;:107,&quot;h&quot;:40,&quot;abs_x&quot;:812,&quot;abs_y&quot;:3181}">Years added lifespan</p>
+                   </div>
+                   <div class="bg-white/5 p-6 rounded-2xl backdrop-blur-sm border border-white/10" bis_size="{&quot;x&quot;:197,&quot;y&quot;:3071,&quot;w&quot;:157,&quot;h&quot;:134,&quot;abs_x&quot;:960,&quot;abs_y&quot;:3112}">
+                       <p class="text-4xl font-medium text-white mb-1" bis_size="{&quot;x&quot;:222,&quot;y&quot;:3096,&quot;w&quot;:107,&quot;h&quot;:40,&quot;abs_x&quot;:985,&quot;abs_y&quot;:3137}">400%</p>
+                       <p class="text-emerald-200/80 text-sm" bis_size="{&quot;x&quot;:222,&quot;y&quot;:3140,&quot;w&quot;:107,&quot;h&quot;:20,&quot;abs_x&quot;:985,&quot;abs_y&quot;:3181}">Recovery speed</p>
+                   </div>
+                   <div class="bg-white/5 p-6 rounded-2xl backdrop-blur-sm border border-white/10" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3221,&quot;w&quot;:157,&quot;h&quot;:114,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3262}">
+                       <p class="text-4xl font-medium text-white mb-1" bis_size="{&quot;x&quot;:49,&quot;y&quot;:3246,&quot;w&quot;:107,&quot;h&quot;:40,&quot;abs_x&quot;:812,&quot;abs_y&quot;:3287}">85</p>
+                       <p class="text-emerald-200/80 text-sm" bis_size="{&quot;x&quot;:49,&quot;y&quot;:3290,&quot;w&quot;:107,&quot;h&quot;:20,&quot;abs_x&quot;:812,&quot;abs_y&quot;:3331}">Patents filed</p>
+                   </div>
+                   <div class="bg-white/5 p-6 rounded-2xl backdrop-blur-sm border border-white/10" bis_size="{&quot;x&quot;:197,&quot;y&quot;:3221,&quot;w&quot;:157,&quot;h&quot;:114,&quot;abs_x&quot;:960,&quot;abs_y&quot;:3262}">
+                       <p class="text-4xl font-medium text-white mb-1" bis_size="{&quot;x&quot;:222,&quot;y&quot;:3246,&quot;w&quot;:107,&quot;h&quot;:40,&quot;abs_x&quot;:985,&quot;abs_y&quot;:3287}">0.01%</p>
+                       <p class="text-emerald-200/80 text-sm" bis_size="{&quot;x&quot;:222,&quot;y&quot;:3290,&quot;w&quot;:107,&quot;h&quot;:20,&quot;abs_x&quot;:985,&quot;abs_y&quot;:3331}">Error margin</p>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-24 bg-white" bis_size="{&quot;x&quot;:0,&quot;y&quot;:3401,&quot;w&quot;:378,&quot;h&quot;:1752,&quot;abs_x&quot;:763,&quot;abs_y&quot;:3442}">
+        <div class="container mx-auto px-6" bis_size="{&quot;x&quot;:0,&quot;y&quot;:3497,&quot;w&quot;:378,&quot;h&quot;:1560,&quot;abs_x&quot;:763,&quot;abs_y&quot;:3538}">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3527,&quot;w&quot;:330,&quot;h&quot;:112,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3568}">
+                <h2 class="text-4xl font-medium tracking-tight text-slate-900 mb-4" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3527,&quot;w&quot;:330,&quot;h&quot;:40,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3568}">Partnership Tiers</h2>
+                <p class="text-lg text-slate-500" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3583,&quot;w&quot;:330,&quot;h&quot;:56,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3624}">Access our proprietary database and synthesis labs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3673,&quot;w&quot;:330,&quot;h&quot;:1384,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3714}">
+                <!-- Basic -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 reveal delay-100 flex flex-col" bis_size="{&quot;x&quot;:24,&quot;y&quot;:3703,&quot;w&quot;:330,&quot;h&quot;:449,&quot;abs_x&quot;:787,&quot;abs_y&quot;:3744}">
+                    <div class="mb-4" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3736,&quot;w&quot;:264,&quot;h&quot;:25,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3777}">
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-200 text-slate-600 text-xs font-semibold tracking-wide uppercase" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3738,&quot;w&quot;:91,&quot;h&quot;:24,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3779}">Academic</span>
+                    </div>
+                    <div class="mb-6" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3778,&quot;w&quot;:264,&quot;h&quot;:40,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3819}">
+                        <span class="text-4xl font-medium tracking-tight text-slate-900" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3776,&quot;w&quot;:118,&quot;h&quot;:43,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3817}">$2,500</span>
+                        <span class="text-slate-500" bis_size="{&quot;x&quot;:180,&quot;y&quot;:3795,&quot;w&quot;:29,&quot;h&quot;:19,&quot;abs_x&quot;:943,&quot;abs_y&quot;:3836}">/mo</span>
+                    </div>
+                    <p class="text-slate-500 mb-8 flex-1" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3842,&quot;w&quot;:264,&quot;h&quot;:72,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3883}">Perfect for university research labs and small independent studies.</p>
+                    <ul class="space-y-4 mb-8 text-sm text-slate-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3946,&quot;w&quot;:264,&quot;h&quot;:92,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3987}">
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3946,&quot;w&quot;:264,&quot;h&quot;:20,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3987}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3948,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:820,&quot;abs_y&quot;:3989}"><path d="M20 6 9 17l-5-5"></path></svg> Access to Dataset A</li>
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3982,&quot;w&quot;:264,&quot;h&quot;:20,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4023}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:3984,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4025}"><path d="M20 6 9 17l-5-5"></path></svg> 5 Simulation hours</li>
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4018,&quot;w&quot;:264,&quot;h&quot;:20,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4059}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4020,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4061}"><path d="M20 6 9 17l-5-5"></path></svg> Basic API access</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl bg-white border border-slate-200 text-slate-900 font-medium hover:bg-slate-50 transition-colors" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4070,&quot;w&quot;:264,&quot;h&quot;:50,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4111}">Start Trial</button>
+                </div>
+
+                <!-- Pro -->
+                <div class="p-8 rounded-3xl bg-[#1a2e26] text-white relative reveal delay-200 transform md:-translate-y-4 flex flex-col shadow-xl" bis_size="{&quot;x&quot;:24,&quot;y&quot;:4155,&quot;w&quot;:330,&quot;h&quot;:445,&quot;abs_x&quot;:787,&quot;abs_y&quot;:4196}">
+                    <div class="absolute top-0 right-0 p-4" bis_size="{&quot;x&quot;:298,&quot;y&quot;:4155,&quot;w&quot;:56,&quot;h&quot;:56,&quot;abs_x&quot;:1061,&quot;abs_y&quot;:4196}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-6 h-6 text-emerald-400" bis_size="{&quot;x&quot;:314,&quot;y&quot;:4171,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:1077,&quot;abs_y&quot;:4212}"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                    </div>
+                    <div class="mb-4" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4187,&quot;w&quot;:266,&quot;h&quot;:25,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4228}">
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold tracking-wide uppercase" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4188,&quot;w&quot;:79,&quot;h&quot;:24,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4229}">Biotech</span>
+                    </div>
+                    <div class="mb-6" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4228,&quot;w&quot;:266,&quot;h&quot;:40,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4269}">
+                        <span class="text-4xl font-medium tracking-tight" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4226,&quot;w&quot;:119,&quot;h&quot;:43,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4267}">$8,000</span>
+                        <span class="text-emerald-200/60" bis_size="{&quot;x&quot;:179,&quot;y&quot;:4246,&quot;w&quot;:29,&quot;h&quot;:19,&quot;abs_x&quot;:942,&quot;abs_y&quot;:4287}">/mo</span>
+                    </div>
+                    <p class="text-emerald-100/70 mb-8 flex-1" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4292,&quot;w&quot;:266,&quot;h&quot;:72,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4333}">For startups and clinical stage companies requiring rapid iteration.</p>
+                    <ul class="space-y-4 mb-8 text-sm text-emerald-50" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4396,&quot;w&quot;:266,&quot;h&quot;:92,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4437}">
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4396,&quot;w&quot;:266,&quot;h&quot;:20,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4437}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-400" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4398,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4439}"><path d="M20 6 9 17l-5-5"></path></svg> Full Database Access</li>
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4432,&quot;w&quot;:266,&quot;h&quot;:20,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4473}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-400" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4434,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4475}"><path d="M20 6 9 17l-5-5"></path></svg> 100 Simulation hours</li>
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4468,&quot;w&quot;:266,&quot;h&quot;:20,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4509}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-400" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4470,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4511}"><path d="M20 6 9 17l-5-5"></path></svg> Priority Synthesis</li>
+                        
+                    </ul>
+                    <button class="w-full py-3 rounded-xl bg-emerald-400 text-[#1a2e26] font-medium hover:bg-emerald-300 transition-colors" bis_size="{&quot;x&quot;:56,&quot;y&quot;:4520,&quot;w&quot;:266,&quot;h&quot;:48,&quot;abs_x&quot;:819,&quot;abs_y&quot;:4561}">Get Access</button>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 reveal delay-300 flex flex-col" bis_size="{&quot;x&quot;:24,&quot;y&quot;:4662,&quot;w&quot;:330,&quot;h&quot;:425,&quot;abs_x&quot;:787,&quot;abs_y&quot;:4703}">
+                    <div class="mb-4" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4695,&quot;w&quot;:264,&quot;h&quot;:25,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4736}">
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-200 text-slate-600 text-xs font-semibold tracking-wide uppercase" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4697,&quot;w&quot;:78,&quot;h&quot;:24,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4738}">Pharma</span>
+                    </div>
+                    <div class="mb-6" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4737,&quot;w&quot;:264,&quot;h&quot;:40,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4778}">
+                        <span class="text-4xl font-medium tracking-tight" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4735,&quot;w&quot;:127,&quot;h&quot;:43,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4776}">Custom</span>
+                    </div>
+                    <p class="text-slate-500 mb-8 flex-1" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4801,&quot;w&quot;:264,&quot;h&quot;:48,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4842}">Tailored infrastructure for global pharmaceutical organizations.</p>
+                    <ul class="space-y-4 mb-8 text-sm text-slate-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4881,&quot;w&quot;:264,&quot;h&quot;:92,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4922}">
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4881,&quot;w&quot;:264,&quot;h&quot;:20,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4922}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4883,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4924}"><path d="M20 6 9 17l-5-5"></path></svg> Unlimited Compute</li>
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4917,&quot;w&quot;:264,&quot;h&quot;:20,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4958}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4919,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4960}"><path d="M20 6 9 17l-5-5"></path></svg> Private Cloud Instance</li>
+                        <li class="flex items-center gap-3" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4953,&quot;w&quot;:264,&quot;h&quot;:20,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4994}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-4 h-4 text-emerald-600" bis_size="{&quot;x&quot;:57,&quot;y&quot;:4955,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:820,&quot;abs_y&quot;:4996}"><path d="M20 6 9 17l-5-5"></path></svg> On-premise integration</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-xl bg-white border border-slate-200 text-slate-900 font-medium hover:bg-slate-50 transition-colors" bis_size="{&quot;x&quot;:57,&quot;y&quot;:5005,&quot;w&quot;:264,&quot;h&quot;:50,&quot;abs_x&quot;:820,&quot;abs_y&quot;:5046}">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white pt-20 pb-10" bis_size="{&quot;x&quot;:0,&quot;y&quot;:5154,&quot;w&quot;:378,&quot;h&quot;:721,&quot;abs_x&quot;:763,&quot;abs_y&quot;:5195}">
+        <div class="container mx-auto px-6" bis_size="{&quot;x&quot;:0,&quot;y&quot;:5234,&quot;w&quot;:378,&quot;h&quot;:601,&quot;abs_x&quot;:763,&quot;abs_y&quot;:5275}">
+            <div class="flex flex-col md:flex-row justify-between items-start mb-16 gap-10" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5234,&quot;w&quot;:330,&quot;h&quot;:448,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5275}">
+                <div class="max-w-xs" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5234,&quot;w&quot;:320,&quot;h&quot;:120,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5275}">
+                    <div class="flex items-center gap-2 mb-6" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5234,&quot;w&quot;:320,&quot;h&quot;:28,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5275}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="orbit" class="lucide lucide-orbit w-6 h-6 text-white" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5236,&quot;w&quot;:24,&quot;h&quot;:24,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5277}"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"></path><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"></path><circle cx="12" cy="12" r="3"></circle><circle cx="19" cy="5" r="2"></circle><circle cx="5" cy="19" r="2"></circle></svg>
+                        <span class="text-lg font-medium tracking-tight" bis_size="{&quot;x&quot;:56,&quot;y&quot;:5234,&quot;w&quot;:109,&quot;h&quot;:28,&quot;abs_x&quot;:819,&quot;abs_y&quot;:5275}">IntegratedBio</span>
+                    </div>
+                    <p class="text-stone-400 text-sm leading-relaxed" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5286,&quot;w&quot;:320,&quot;h&quot;:68,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5327}">
+                        Engineering the future of humanity through precision biology and computational intelligence.
+                    </p>
+                </div>
+                
+                <div class="flex flex-wrap gap-12 md:gap-24" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5394,&quot;w&quot;:330,&quot;h&quot;:288,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5435}">
+                    <div bis_size="{&quot;x&quot;:24,&quot;y&quot;:5394,&quot;w&quot;:115,&quot;h&quot;:120,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5435}">
+                        <h4 class="text-sm font-medium text-white mb-4 uppercase tracking-wider" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5394,&quot;w&quot;:115,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5435}">Product</h4>
+                        <ul class="space-y-3 text-stone-400 text-sm" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5430,&quot;w&quot;:115,&quot;h&quot;:84,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5471}">
+                            <li bis_size="{&quot;x&quot;:24,&quot;y&quot;:5430,&quot;w&quot;:115,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5471}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5432,&quot;w&quot;:115,&quot;h&quot;:17,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5473}">Discovery Engine</a></li>
+                            <li bis_size="{&quot;x&quot;:24,&quot;y&quot;:5462,&quot;w&quot;:115,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5503}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5464,&quot;w&quot;:103,&quot;h&quot;:17,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5505}">Lab Automation</a></li>
+                            <li bis_size="{&quot;x&quot;:24,&quot;y&quot;:5494,&quot;w&quot;:115,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5535}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5496,&quot;w&quot;:82,&quot;h&quot;:17,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5537}">Clinical Data</a></li>
+                        </ul>
+                    </div>
+                    <div bis_size="{&quot;x&quot;:187,&quot;y&quot;:5394,&quot;w&quot;:76,&quot;h&quot;:120,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5435}" class="">
+                        <h4 class="text-sm font-medium text-white mb-4 uppercase tracking-wider" bis_size="{&quot;x&quot;:187,&quot;y&quot;:5394,&quot;w&quot;:76,&quot;h&quot;:20,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5435}">Company</h4>
+                        <ul class="space-y-3 text-stone-400 text-sm" bis_size="{&quot;x&quot;:187,&quot;y&quot;:5430,&quot;w&quot;:76,&quot;h&quot;:84,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5471}">
+                            <li bis_size="{&quot;x&quot;:187,&quot;y&quot;:5430,&quot;w&quot;:76,&quot;h&quot;:20,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5471}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:187,&quot;y&quot;:5432,&quot;w&quot;:39,&quot;h&quot;:17,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5473}">About</a></li>
+                            <li bis_size="{&quot;x&quot;:187,&quot;y&quot;:5462,&quot;w&quot;:76,&quot;h&quot;:20,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5503}" class=""><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:187,&quot;y&quot;:5464,&quot;w&quot;:52,&quot;h&quot;:17,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5505}">Careers</a></li>
+                            <li bis_size="{&quot;x&quot;:187,&quot;y&quot;:5494,&quot;w&quot;:76,&quot;h&quot;:20,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5535}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:187,&quot;y&quot;:5496,&quot;w&quot;:36,&quot;h&quot;:17,&quot;abs_x&quot;:950,&quot;abs_y&quot;:5537}">Press</a></li>
+                        </ul>
+                    </div>
+                    <div bis_size="{&quot;x&quot;:24,&quot;y&quot;:5562,&quot;w&quot;:54,&quot;h&quot;:120,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5603}">
+                        <h4 class="text-sm font-medium text-white mb-4 uppercase tracking-wider" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5562,&quot;w&quot;:54,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5603}">Legal</h4>
+                        <ul class="space-y-3 text-stone-400 text-sm" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5598,&quot;w&quot;:54,&quot;h&quot;:84,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5639}">
+                            <li bis_size="{&quot;x&quot;:24,&quot;y&quot;:5598,&quot;w&quot;:54,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5639}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5600,&quot;w&quot;:49,&quot;h&quot;:17,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5641}">Privacy</a></li>
+                            <li bis_size="{&quot;x&quot;:24,&quot;y&quot;:5630,&quot;w&quot;:54,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5671}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5632,&quot;w&quot;:41,&quot;h&quot;:17,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5673}">Terms</a></li>
+                            <li bis_size="{&quot;x&quot;:24,&quot;y&quot;:5662,&quot;w&quot;:54,&quot;h&quot;:20,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5703}"><a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5664,&quot;w&quot;:54,&quot;h&quot;:17,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5705}">Security</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4" bis_size="{&quot;x&quot;:24,&quot;y&quot;:5746,&quot;w&quot;:330,&quot;h&quot;:89,&quot;abs_x&quot;:787,&quot;abs_y&quot;:5787}">
+                <p class="text-stone-500 text-xs" bis_size="{&quot;x&quot;:60,&quot;y&quot;:5779,&quot;w&quot;:257,&quot;h&quot;:16,&quot;abs_x&quot;:823,&quot;abs_y&quot;:5820}">© 2024 IntegratedBio Inc. All rights reserved.</p>
+                <div class="flex gap-6 text-stone-500" bis_size="{&quot;x&quot;:141,&quot;y&quot;:5811,&quot;w&quot;:96,&quot;h&quot;:24,&quot;abs_x&quot;:904,&quot;abs_y&quot;:5852}">
+                    <a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:141,&quot;y&quot;:5811,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:904,&quot;abs_y&quot;:5852}"><iconify-icon icon="simple-icons:x" width="16" bis_size="{&quot;x&quot;:141,&quot;y&quot;:5813,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:904,&quot;abs_y&quot;:5854}"></iconify-icon></a>
+                    <a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:181,&quot;y&quot;:5811,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:944,&quot;abs_y&quot;:5852}"><iconify-icon icon="simple-icons:linkedin" width="16" bis_size="{&quot;x&quot;:181,&quot;y&quot;:5813,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:944,&quot;abs_y&quot;:5854}"></iconify-icon></a>
+                    <a href="#" class="hover:text-white transition-colors" bis_size="{&quot;x&quot;:221,&quot;y&quot;:5811,&quot;w&quot;:16,&quot;h&quot;:24,&quot;abs_x&quot;:984,&quot;abs_y&quot;:5852}"><iconify-icon icon="simple-icons:github" width="16" bis_size="{&quot;x&quot;:221,&quot;y&quot;:5813,&quot;w&quot;:16,&quot;h&quot;:16,&quot;abs_x&quot;:984,&quot;abs_y&quot;:5854}"></iconify-icon></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+</body></html>
